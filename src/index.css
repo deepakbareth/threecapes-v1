@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Outfit', system-ui, -apple-system, sans-serif;
+  --font-serif: 'Playfair Display', Georgia, serif;
+
+
+  /* Inverted Theme Palette (Light Mode) */
+  --color-brand-50: #121e1a;
+  /* Text becomes dark */
+  --color-brand-100: #1f332c;
+  --color-brand-200: #2d4c42;
+  --color-brand-300: #3c6558;
+  --color-brand-400: #4e8271;
+  --color-brand-500: #6ea392;
+  --color-brand-600: #8ebfae;
+  --color-brand-700: #b9dcd0;
+  --color-brand-800: #dcece7;
+  --color-brand-900: #f2f7f5;
+  /* Cards background (light grey) */
+  --color-brand-950: #ffffff;
+  /* Main background (white) */
+  /* Cozy Brown Accent Colors (Slightly darkened for visibility on light bg) */
+  --color-accent-50: #382417;
+  --color-accent-400: #7a5435;
+  --color-accent-500: #65462d;
+
+  /* Cozy Brown Accent Colors */
+  /* --color-accent-50: #fdfaf6; */
+  --color-accent-100: #f8f1e7;
+  --color-accent-200: #f0e1cb;
+  --color-accent-300: #e5c9a2;
+  /* --color-accent-400: #d8af78; */
+  /* --color-accent-500: #c7965e; */
+  --color-accent-600: #b07d4a;
+  --color-accent-700: #93663d;
+  --color-accent-800: #7a5435;
+  --color-accent-900: #65462d;
+  --color-accent-950: #382417;
+}
+
+/* Base custom styles using new v4 structure */
+html,
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-brand-950);
+  color: var(--color-brand-50);
+  scroll-behavior: smooth;
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-brand-950);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-brand-800);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-brand-700);
+}
